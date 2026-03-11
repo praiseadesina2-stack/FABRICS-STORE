@@ -1,0 +1,20 @@
+body{
+    background-color: rgb(241, 184, 213);
+}
+header{
+    background-color: rgb(241, 184, 213);
+}
+
+#qp{
+    font-family: serif;
+    color: rgb(0, 0, 0);
+}
+#qp2{
+    color: rgb(0, 0, 0);
+}
+#q{
+    background-color: rgb(247,246,244);
+}
+#p{
+    background-color: rgb(56,74,98);
+}
